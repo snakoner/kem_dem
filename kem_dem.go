@@ -40,11 +40,11 @@ func keyToHexString(key []byte) string {
 	return hex.EncodeToString(key)
 }
 
-func privKeyToHexString(key *ecdh.PrivateKey) string {
+func PrivKeyToHexString(key *ecdh.PrivateKey) string {
 	return keyToHexString(key.Bytes())
 }
 
-func pubKeyToHexString(key *ecdh.PublicKey) string {
+func PubKeyToHexString(key *ecdh.PublicKey) string {
 	return keyToHexString(key.Bytes())
 }
 
